@@ -2,7 +2,7 @@ import {
   AlertTriangle,
   ArrowRight,
   CalendarClock,
-  IndianRupee,
+  Banknote,
   Package,
   Plus,
   ShoppingCart,
@@ -143,7 +143,7 @@ export function DashboardPage({ onNavigate }: DashboardPageProps) {
           <div className="kpi-top">
             <span className="kpi-label">Today’s Sales</span>
             <span className="kpi-icon orange">
-              <IndianRupee size={17} />
+              <Banknote size={17} />
             </span>
           </div>
           <div className="kpi-value tabular">{formatCurrency(metrics.todaySales, cur)}</div>

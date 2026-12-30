@@ -90,7 +90,7 @@ export function Layout({ activePage, onNavigate, children }: LayoutProps) {
     setMobileOpen(false);
   };
 
-  const todayLabel = new Date().toLocaleDateString('en-IN', {
+  const todayLabel = new Date().toLocaleDateString('en-PK', {
     weekday: 'short',
     day: 'numeric',
     month: 'short',
@@ -98,7 +98,7 @@ export function Layout({ activePage, onNavigate, children }: LayoutProps) {
   });
 
   const meta = PAGE_TITLES[activePage];
-  const initial = (state.settings.shopName.trim()[0] || 'M').toUpperCase();
+  const initial = (state.settings.shopName.trim()[0] || 'L').toUpperCase();
 
   return (
     <div className="app-shell">

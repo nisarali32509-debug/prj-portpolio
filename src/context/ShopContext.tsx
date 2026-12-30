@@ -30,7 +30,7 @@ import {
   roundQty,
 } from '../utils/format.ts';
 
-const STORAGE_KEY = 'madhuram_sweet_shop_v1';
+const STORAGE_KEY = 'lala_general_store_v1';
 
 export interface ToastMessage {
   id: string;
@@ -858,7 +858,7 @@ export function ShopProvider({ children }: { children: ReactNode }) {
 }
 
 function prevSafeCurrency(currency: string, val: number): string {
-  return `${currency}${val.toLocaleString('en-IN', { maximumFractionDigits: 2 })}`;
+  return `${currency}${val.toLocaleString('en-PK', { maximumFractionDigits: 2 })}`;
 }
 
 // eslint-disable-next-line react-refresh/only-export-components

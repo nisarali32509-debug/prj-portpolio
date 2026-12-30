@@ -26,12 +26,12 @@ function daysFromNowKey(daysFromNow: number): string {
 }
 
 const DEFAULT_SETTINGS: ShopSettings = {
-  shopName: 'Madhuram Sweets & Store',
+  shopName: 'Lala General Store',
   tagline: 'Fresh Pure Ghee Sweets, Namkeen & Daily Essentials',
   phone: '+91 98765 43210',
   address: '14 Market Road, Near Gandhi Chowk, Jaipur',
   gstNumber: '08ABCDE1234F1Z5',
-  currency: '₹',
+  currency: 'PKR ',
   taxEnabledDefault: false,
   defaultTaxRate: 5,
   roundOffDefault: true,

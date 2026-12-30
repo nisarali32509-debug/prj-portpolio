@@ -427,7 +427,7 @@ export function PosPage() {
               <ShoppingBag size={26} />
               <div style={{ fontSize: 13.5, fontWeight: 500 }}>Tap any sweet or item to add</div>
               <div style={{ fontSize: 12 }}>
-                Weight items open the fast <strong>g / kg / ₹ calculator</strong>
+                Weight items open the fast <strong>g / kg / {cur.trim()} calculator</strong>
               </div>
             </div>
           ) : (

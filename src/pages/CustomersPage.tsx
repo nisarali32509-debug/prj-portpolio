@@ -1,4 +1,4 @@
-import { Edit3, History, IndianRupee, Plus, Search, Trash2, Users } from 'lucide-react';
+import { Banknote, Edit3, History, Plus, Search, Trash2, Users } from 'lucide-react';
 import { useMemo, useState } from 'react';
 import { Modal } from '../components/Modal.tsx';
 import { useShop } from '../context/ShopContext.tsx';
@@ -83,7 +83,7 @@ export function CustomersPage() {
         <div className="kpi-card">
           <div className="kpi-top">
             <span className="kpi-label">Total Udhaar / Due</span>
-            <span className="kpi-icon red"><IndianRupee size={17} /></span>
+            <span className="kpi-icon red"><Banknote size={17} /></span>
           </div>
           <div className="kpi-value tabular text-danger">{formatCurrency(summary.totalDue, cur)}</div>
           <div className="kpi-meta">From {summary.dueCount} customer{summary.dueCount === 1 ? '' : 's'}</div>
@@ -91,7 +91,7 @@ export function CustomersPage() {
         <div className="kpi-card">
           <div className="kpi-top">
             <span className="kpi-label">Repeat Business</span>
-            <span className="kpi-icon green"><IndianRupee size={17} /></span>
+            <span className="kpi-icon green"><Banknote size={17} /></span>
           </div>
           <div className="kpi-value tabular">{formatCurrency(summary.totalSpent, cur)}</div>
           <div className="kpi-meta">Lifetime sales from saved customers</div>

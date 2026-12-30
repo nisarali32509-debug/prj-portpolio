@@ -8,10 +8,10 @@ export function roundQty(value: number): number {
   return Math.round((value + Number.EPSILON) * 1000) / 1000;
 }
 
-export function formatCurrency(amount: number, currency = '₹', showDecimals = false): string {
+export function formatCurrency(amount: number, currency = 'PKR ', showDecimals = false): string {
   const safe = Number.isFinite(amount) ? amount : 0;
   const abs = Math.abs(safe);
-  const formatted = abs.toLocaleString('en-IN', {
+  const formatted = abs.toLocaleString('en-PK', {
     minimumFractionDigits: showDecimals ? 2 : Number.isInteger(abs) ? 0 : 2,
     maximumFractionDigits: 2,
   });
@@ -46,12 +46,12 @@ export function isSameDay(a: Date | string, b: Date | string): boolean {
 
 export function formatShortDate(iso: string): string {
   const d = new Date(iso);
-  return d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short' });
+  return d.toLocaleDateString('en-PK', { day: 'numeric', month: 'short' });
 }
 
 export function formatFullDateTime(iso: string): string {
   const d = new Date(iso);
-  return d.toLocaleString('en-IN', {
+  return d.toLocaleString('en-PK', {
     day: 'numeric',
     month: 'short',
     year: 'numeric',
@@ -62,7 +62,7 @@ export function formatFullDateTime(iso: string): string {
 
 export function formatTime(iso: string): string {
   const d = new Date(iso);
-  return d.toLocaleTimeString('en-IN', { hour: '2-digit', minute: '2-digit' });
+  return d.toLocaleTimeString('en-PK', { hour: '2-digit', minute: '2-digit' });
 }
 
 export function formatDayLabel(dateKey: string): string {
@@ -73,7 +73,7 @@ export function formatDayLabel(dateKey: string): string {
   yest.setDate(yest.getDate() - 1);
   if (dateKey === todayKey) return 'Today';
   if (dateKey === formatDateKey(yest)) return 'Yest.';
-  return dt.toLocaleDateString('en-IN', { weekday: 'short' });
+  return dt.toLocaleDateString('en-PK', { weekday: 'short' });
 }
 
 export function createId(prefix: string): string {

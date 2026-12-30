@@ -60,8 +60,9 @@ export function SettingsPage() {
               value={form.currency}
               onChange={(e) => setForm({ ...form, currency: e.target.value })}
             >
-              <option value="₹">₹ (INR - Rupee)</option>
+              <option value="PKR ">PKR (Pakistani Rupee)</option>
               <option value="Rs.">Rs. (Rupees)</option>
+              <option value="₹">₹ (INR - Rupee)</option>
               <option value="$">$ (USD - Dollar)</option>
               <option value="£">£ (GBP - Pound)</option>
               <option value="€">€ (EUR - Euro)</option>
