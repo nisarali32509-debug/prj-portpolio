@@ -70,7 +70,9 @@ export type NavPage =
   | 'customers'
   | 'calculator'
   | 'reports'
-  | 'settings';
+  | 'settings'
+  | 'about'
+  | 'contact';
 
 export interface Product {
   id: string;

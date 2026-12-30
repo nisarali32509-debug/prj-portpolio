@@ -2,7 +2,9 @@ import { useState } from 'react';
 import { Layout } from './components/Layout.tsx';
 import { ToastContainer } from './components/ToastContainer.tsx';
 import { ShopProvider } from './context/ShopContext.tsx';
+import { AboutPage } from './pages/AboutPage.tsx';
 import { CalculatorPage } from './pages/CalculatorPage.tsx';
+import { ContactPage } from './pages/ContactPage.tsx';
 import { CustomersPage } from './pages/CustomersPage.tsx';
 import { DashboardPage } from './pages/DashboardPage.tsx';
 import { ExpensesPage } from './pages/ExpensesPage.tsx';
@@ -39,6 +41,10 @@ function ShopApp() {
         return <ReportsPage />;
       case 'settings':
         return <SettingsPage />;
+      case 'about':
+        return <AboutPage onNavigate={setActivePage} />;
+      case 'contact':
+        return <ContactPage />;
     }
   };
 

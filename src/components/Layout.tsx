@@ -2,7 +2,9 @@ import {
   BarChart3,
   Calculator,
   CalendarClock,
+  Info,
   LayoutDashboard,
+  Mail,
   Menu,
   Package,
   Plus,
@@ -56,6 +58,13 @@ const NAV_GROUPS: { label: string; items: NavItem[] }[] = [
       { id: 'settings', label: 'Settings', icon: Settings },
     ],
   },
+  {
+    label: 'Store Info',
+    items: [
+      { id: 'about', label: 'About Us', icon: Info },
+      { id: 'contact', label: 'Contact', icon: Mail },
+    ],
+  },
 ];
 
 const PAGE_TITLES: Record<NavPage, { title: string; subtitle: string }> = {
@@ -69,6 +78,8 @@ const PAGE_TITLES: Record<NavPage, { title: string; subtitle: string }> = {
   calculator: { title: 'Sweet Shop Calculators', subtitle: 'Rate-to-weight, batch costing, GST & counter calc' },
   reports: { title: 'Profit & Loss Reports', subtitle: 'Revenue, margins, expenses & top-selling items' },
   settings: { title: 'Shop Settings & Backup', subtitle: 'Customize receipt details, tax defaults & data' },
+  about: { title: 'About Our Store', subtitle: 'Our story, daily freshness & store departments' },
+  contact: { title: 'Contact Us', subtitle: 'Store details, opening hours & customer inquiries' },
 };
 
 export function Layout({ activePage, onNavigate, children }: LayoutProps) {
